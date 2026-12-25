@@ -1,0 +1,33 @@
+{
+  "name": "thamo",
+  "version": "0.1.0",
+  "description": "Family scam shield for parents: practise fake calls, check suspicious messages by voice in English, Hindi or Bengali, and call family first. Built with Sarvam AI.",
+  "main": "server.js",
+  "author": "Sayandeep Dutta",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/redhatsam09/thamo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/redhatsam09/thamo/issues"
+  },
+  "keywords": [
+    "sarvam-ai",
+    "scam-detection",
+    "fraud-prevention",
+    "voice",
+    "accessibility",
+    "elder-care",
+    "hindi",
+    "bengali"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
